@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrasi User</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .register-box {
+            background: white;
+            border: 1px solid #ccc;
+            padding: 20px 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.2);
+            width: 320px;
+            text-align: center;
+        }
+        h2 {
+            margin-bottom: 20px;
+        }
+        input, select {
+            width: 90%;
+            padding: 8px;
+            margin: 6px 0;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="register-box">
+        <h2>Registrasi User</h2>
+        <form action="#" method="post">
+            <label>Nama Lengkap:</label><br>
+            <input type="text" name="nama" required><br>
+            <label>Email:</label><br>
+            <input type="email" name="email" required><br>
+            <label>Username:</label><br>
+            <input type="text" name="username" required><br>
+            <label>Password:</label><br>
+            <input type="password" name="password" required><br>
+            <label>Cek Password:</label><br>
+            <input type="password" name="cek_password" required><br>
+            <label>Kategori:</label><br>
+            <select name="kategori" required>
+                <option value="Pegawai">Pegawai</option>
+                <option value="Mahasiswa">Mahasiswa</option>
+                <option value="Admin">Admin</option>
+            </select><br>
+            <button type="submit">Daftar</button>
+        </form>
+    </div>
+</body>
+</html>
